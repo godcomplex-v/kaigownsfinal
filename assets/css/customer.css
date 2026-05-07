@@ -1,0 +1,4 @@
+.sidebar--customer{background:#702838;color:#fff}
+.sidebar--customer .sidebar__brand{color:#fff}
+.sidebar--customer .nav-link{color:#f8f1e8}
+.sidebar--customer .nav-link:hover,.sidebar--customer .nav-link.active{background:rgba(212,175,55,.18);color:#fff}

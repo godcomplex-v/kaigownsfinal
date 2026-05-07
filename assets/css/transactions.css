@@ -1,0 +1,15 @@
+.stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.75rem;margin-bottom:1.5rem}
+.stat-card{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:.9rem .5rem;border-radius:var(--radius);border:1px solid var(--border);background:var(--surface);text-decoration:none;color:var(--text-main);transition:box-shadow .15s,transform .12s;box-shadow:var(--shadow-sm)}
+.stat-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.stat-num{font-size:1.75rem;font-weight:800;line-height:1}.stat-label{font-size:.75rem;color:var(--text-muted);margin-top:.2rem;text-align:center}
+.stat-card--pending .stat-num{color:#7a5a12}.stat-card--active .stat-num{color:#702838}.stat-card--overdue .stat-num{color:#702838}
+.stat-card--returned .stat-num{color:#3f6b2f}.stat-card--completed .stat-num{color:#702838}.stat-card--sales .stat-num{color:#702838}
+.txn-tab-bar{display:flex;gap:.25rem;flex-wrap:wrap;border-bottom:2px solid var(--border);margin-bottom:1.25rem}
+.customer-cell{display:flex;flex-direction:column}.customer-name{font-weight:500}.customer-sub{font-size:.8rem;color:var(--text-muted)}
+.badge--type-rent{background:#f7e7dc;color:#702838}.badge--type-sale{background:#f8e4e8;color:#702838}.badge--out-of-stock{background:#f8e4e8;color:#702838;font-size:.78rem}
+.due-warning td{background:#fff7ec}.due-critical td{background:#fbedf0}.overdue-row td{background:#fbedf0}
+.days-pill{display:inline-block;padding:.2rem .6rem;border-radius:999px;font-size:.8rem;font-weight:600;background:#fff3cf;color:#702838}
+.days-pill.due-warning{background:#fff3cf;color:#7a5a12}.days-pill.due-critical{background:#f8e4e8;color:#702838}
+.penalty-amt{color:#702838;font-weight:700}
+.penalty-notice{display:flex;gap:1.5rem;background:#fbedf0;border:1px solid #d9a4ac;border-radius:var(--radius);padding:.65rem 1rem;margin-top:.75rem;font-size:.9rem}
+.modal-note{font-size:.85rem;color:var(--text-muted);margin-top:.35rem}

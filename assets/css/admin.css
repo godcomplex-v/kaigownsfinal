@@ -1,0 +1,4 @@
+.sidebar--admin{background:#702838;color:#e8e8f0}
+.sidebar--admin .sidebar__brand{color:var(--admin-accent)}
+.sidebar--admin .nav-link{color:#cbd5e1}
+.sidebar--admin .nav-link:hover,.sidebar--admin .nav-link.active{background:rgba(212,175,55,.18);color:var(--admin-accent)}
